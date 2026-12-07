@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%; /* stop iOS from auto-resizing text in landscape */
+    scroll-behavior: smooth;
+  }
+
+  /* Safety net: never allow an accidental sideways scroll on phones.
+     (clip, not hidden, so the sticky navbar keeps working) */
+  body {
+    overflow-x: clip;
+  }
+}
